@@ -1,0 +1,24 @@
+name: BasketScoreboard
+version: '${version}'
+main: dev.basket.basketscoreboard.BasketScoreboard
+api-version: '26.1'
+description: Donut SMP style sidebar scoreboard (money, playtime, name, rank)
+authors: [Basket]
+softdepend: [Vault, Essentials, EconomyShopGUI, LuckPerms]
+
+commands:
+  basketscoreboard:
+    description: Manage the BasketScoreboard sidebar
+    usage: /<command> <reload|toggle>
+    aliases: [bsb]
+
+permissions:
+  basketscoreboard.use:
+    description: See the sidebar scoreboard
+    default: true
+  basketscoreboard.toggle:
+    description: Toggle your own scoreboard
+    default: true
+  basketscoreboard.reload:
+    description: Reload the config
+    default: op

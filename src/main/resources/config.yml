@@ -1,0 +1,50 @@
+# ───────────────────────────────────────────────
+#  BasketScoreboard
+#  All text uses MiniMessage: https://docs.advntr.dev/minimessage/format.html
+#
+#  Placeholders usable in any line:
+#    <player>    username
+#    <money>     Vault balance (works with Essentials / EconomyShopGUI)
+#    <kills>     player kills
+#    <deaths>    deaths
+#    <kdr>       kills / deaths
+#    <playtime>  total time played
+#    <online>    players online
+#    <rank>      LuckPerms prefix or group (needs LuckPerms installed)
+# ───────────────────────────────────────────────
+
+title: "<gradient:#00c6ff:#0072ff><bold>BASKET SMP</bold></gradient>"
+
+# How often the board refreshes, in ticks (20 = 1 second)
+update-interval-ticks: 20
+
+# Money display
+currency-symbol: "$"
+money-format: abbreviated      # abbreviated = $1.2K / $3.4M   |   full = $1,234.56
+
+# Only used if you add <rank> to a line and have LuckPerms
+rank-source: prefix            # prefix | group
+rank-fallback: "<gray>Member"
+
+# Worlds where the board is hidden
+disabled-worlds: []
+
+# Up to 15 lines. Top line first. Blank lines: " "
+lines:
+  - " "
+  - "<#00c6ff>» <gray>Name <white><player>"
+  - "<#00c6ff>» <gray>Balance <aqua><money>"
+  - "<#00c6ff>» <gray>Kills <white><kills>"
+  - "<#00c6ff>» <gray>Deaths <white><deaths>"
+  - "<#00c6ff>» <gray>Playtime <aqua><playtime>"
+  - " "
+  - "<#0072ff>play.yourserver.net"
+
+messages:
+  prefix: "<#00c6ff>[Basket] <gray>"
+  reloaded: "Config reloaded."
+  toggled-on: "Scoreboard <green>enabled<gray>."
+  toggled-off: "Scoreboard <red>disabled<gray>."
+  no-permission: "<red>You don't have permission."
+  usage: "Usage: /basketscoreboard <reload|toggle>"
+  players-only: "Only players can use this."
